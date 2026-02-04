@@ -1,0 +1,210 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- OPEN GRAPH ДЛЯ МЕССЕНДЖЕРОВ (Те самые расширенные теги) -->
+    <meta property="og:title" content="Вертикаль-Дон — Безупречная кровля на Юге России">
+    <meta property="og:description" content="Рассчитайте стоимость кровли онлайн. Работаем в Ростове, Краснодаре и новых регионах.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="don1.jpg">
+
+    <!-- БАЗОВЫЕ ТЕГИ -->
+    <title>Вертикаль-Дон — Кровельные работы</title>
+
+    <!-- ТЕХНИЧЕСКАЯ ЧАСТЬ (Дизайн и шрифты) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+
+    <style>
+        :root { --accent: #4F46E5; --red: #E11D48; --bg: #0a0a0a; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: #f8fafc; scroll-behavior: smooth; }
+        
+        .glass-calc { background: rgba(18, 18, 18, 0.95); border: 2px solid var(--accent); border-radius: 2.5rem; box-shadow: 0 0 40px rgba(79, 70, 229, 0.2); }
+        .input-range { accent-color: var(--accent); width: 100%; cursor: pointer; }
+        
+        .nav-float { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); z-index: 100; 
+                     width: 95%; max-width: 600px; background: rgba(15, 15, 15, 0.98); 
+                     border: 1px solid var(--accent); border-radius: 2rem; backdrop-filter: blur(15px); }
+        
+        .max-tag { border: 1px solid #3b82f6; color: #3b82f6; padding: 1px 5px; border-radius: 4px; font-size: 0.7rem; font-weight: 900; }
+        
+        .cta-btn { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
+        .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.4); }
+        
+        .btn-indigo { background: var(--accent); color: white; }
+        .btn-outline { border: 2px solid var(--accent); color: white; background: transparent; }
+        
+        /* Исправление синего номера телефона */
+        header a { color: white !important; text-decoration: none !important; }
+    </style>
+</head>
+
+<body>
+
+    <header class="fixed top-0 w-full z-50 px-6 py-5 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-black italic uppercase tracking-tighter" role="img" aria-label="Вертикаль-Дон Логотип">Вертикаль-<span class="text-[#E11D48]">Дон</span></div>
+            <a href="tel:+79110743258" class="text-[10px] md:text-sm font-bold border border-indigo-500/30 px-5 py-2 rounded-xl bg-indigo-500/5 hover:bg-indigo-500/20 transition">+7 (911) 074-32-58</a>
+        </div>
+    </header>
+
+    <main id="main-content" role="main" class="pt-32 pb-44">
+        
+        <section class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mb-20">
+            <!-- ТЕКСТОВЫЙ БЛОК -->
+<div>
+    <span class="text-indigo-400 text-xs font-bold uppercase tracking-[0.4em] mb-4 block italic">Премиум кровля на Юге</span>
+    <h1 class="text-5xl md:text-7xl font-black mb-8 uppercase italic leading-none">Вертикаль-<span class="text-[#E11D48]">ДОН</span></h1>
+    
+    <div class="space-y-6 text-slate-300 text-lg leading-relaxed mb-10">
+        <!-- Основное описание -->
+        <p>Монтаж и ремонт кровли любой сложности: <span class="text-white font-bold">Ростов, Краснодар, Донецк, Луганск</span>. Мы обеспечиваем полную логистику материалов в новые регионы и фиксируем смету в договоре.</p>
+        
+        <!-- Блок про честную смету (заменяем дубль на важный смысл) -->
+        <div class="border-l-2 border-[#E11D48] pl-4 space-y-2">
+            <p class="text-sm italic text-white font-semibold">Цены в интернете часто бывают недостоверными. Мы работаем иначе:</p>
+            <p class="text-sm text-slate-400 italic">Вы получаете актуальную персональную смету, которая <span class="text-white font-bold underline decoration-[#E11D48]">фиксируется в договоре</span> и остается неизменной до завершения всех работ.</p>
+        </div>
+
+        <p class="text-xs text-indigo-400 font-bold uppercase tracking-wider italic">Финальный расчет — только после изучения вашего проекта.</p>
+    </div>
+
+
+                <!-- КНОПКИ В РЯД -->
+                <p class="text-sm border-l-2 border-indigo-500 pl-4 italic">Используйте калькулятор для предварительного расчета...</p>
+
+<div class="flex flex-col sm:flex-row gap-4 mt-8 mb-10">
+    <a href="https://t.me/M_lexxx" target="_blank" class="cta-btn btn-indigo px-8 py-4 rounded-2xl w-full sm:w-auto">
+        <i class="fab fa-telegram-plane"></i> ОТПРАВИТЬ ПРОЕКТ
+    </a>
+    <a href="https://t.me/rostovstroy61" target="_blank" class="cta-btn btn-outline px-8 py-4 rounded-2xl w-full sm:w-auto">
+    <i class="fas fa-images"></i> ПРИМЕРЫ РАБОТ
+</a>
+
+</div>
+ </div>
+            </div>
+
+            <!-- КАЛЬКУЛЯТОР -->
+<div class="glass-calc p-8 md:p-10 w-full">
+    <h2 class="text-2xl font-black uppercase italic mb-8 text-center tracking-tight text-white">Калькулятор <span class="text-indigo-400">онлайн</span></h2>
+    
+    <div class="space-y-6">
+        <!-- ВЫБОР МАТЕРИАЛА -->
+        <div>
+            <label for="roofType" class="text-[10px] uppercase font-bold tracking-widest text-slate-500 block mb-2 italic">1. Стоимость материала (за м²)</label>
+            <select id="roofType" class="w-full bg-black/40 border border-white/10 rounded-xl p-4 text-white outline-none focus:border-indigo-500 transition cursor-pointer appearance-none" onchange="calculate()">
+                <option value="" disabled selected hidden>Выберите материал...</option>
+                <option value="1200">Металлочерепица (от 600₽)</option>
+                <option value="1500">Мягкая кровля (от 350₽)</option>
+                <option value="2100">Фальцевая кровля (от 700₽)</option>
+                <option value="900">Профнастил (от 900₽)</option>
+            </select>
+        </div>
+
+        <!-- ВЫБОР РАБОТЫ -->
+        <div>
+            <label for="workType" class="text-[10px] uppercase font-bold tracking-widest text-slate-500 block mb-2 italic">2. Стоимость монтажных работ (за м²)</label>
+            <select id="workType" class="w-full bg-black/40 border border-white/10 rounded-xl p-4 text-white outline-none focus:border-indigo-500 transition cursor-pointer appearance-none" onchange="calculate()">
+                <option value="600">Базовый монтаж (от 1350₽)</option>
+                <option value="900">Сложная кровля (от 2000₽)</option>
+                <option value="400">Только настил (от 2500₽)</option>
+                <option value="0">Без монтажа (0₽)</option>
+            </select>
+        </div>
+
+        <!-- ПЛОЩАДЬ -->
+        <div>
+            <div class="flex justify-between mb-2">
+                <label for="areaRange" class="text-[10px] uppercase font-bold tracking-widest text-slate-500">3. Площадь кровли</label>
+                <span id="areaValue" class="text-indigo-400 font-bold">150 м²</span>
+            </div>
+            <input type="range" id="areaRange" min="20" max="1000" value="150" class="input-range" oninput="calculate()">
+        </div>
+
+        <!-- ИТОГ -->
+        <div class="bg-indigo-500/5 border border-indigo-500/20 rounded-[2rem] p-6 text-center relative overflow-hidden">
+            <div class="relative z-10">
+                <span class="text-[11px] uppercase font-bold tracking-[0.2em] text-slate-400 block mb-1">Итого (Материал + Работа)</span>
+                <div id="totalPrice" class="text-4xl md:text-5xl font-black text-white italic tracking-tighter">--- ₽</div>
+                <p class="text-[9px] text-indigo-400/60 mt-4 uppercase font-medium">Точная смета фиксируется в договоре</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        </section>
+
+        <!-- ПРИМЕРЫ РАБОТ (BENTO) -->
+        <section id="portfolio" class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:col-span-2 h-[300px] md:h-[450px] rounded-[2.5rem] overflow-hidden relative group border border-white/5 shadow-xl">
+                <img src="don1.jpg" alt="Пример монтажа кровли" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent"></div>
+                <div class="absolute bottom-8 left-8 text-2xl font-black italic uppercase">Ростовская обл.</div>
+            </div>
+            <div class="h-[300px] md:h-[450px] rounded-[2.5rem] overflow-hidden relative group border border-white/5 shadow-xl">
+                <img src="don2.jpg" alt="Кровля Краснодар" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent"></div>
+                <div class="absolute bottom-8 left-8 text-2xl font-black italic uppercase text-[#E11D48]">ДНР / ЛНР</div>
+            </div>
+        </section>
+
+    </main>
+
+            <!-- ПАНЕЛЬ МЕССЕНДЖЕРОВ (FIXED) -->
+    <nav class="nav-float p-3 flex justify-around items-center" aria-label="Быстрая связь">
+        <!-- Текстовый Telegram -->
+        <a href="https://t.me/M_lexxx" target="_blank" class="flex flex-col items-center hover:scale-110 transition" aria-label="Telegram">
+            <span style="border: 1px solid #3b82f6; color: #3b82f6; padding: 1px 5px; border-radius: 4px; font-size: 0.7rem; font-weight: 900;">TG</span>
+        </a>
+        
+        <!-- Messenger MAX (теперь тоже синий) -->
+        <a href="https://max.ru/u/f9LHodD0cOJ3IpKDPoSV2miWh9BakGQYRt4ppSqa9DLmwJkiy3w5T2YI6rQ" target="_blank" class="flex flex-col items-center hover:scale-110 transition" aria-label="Messenger Max">
+            <span style="border: 1px solid #3b82f6; color: #3b82f6; padding: 1px 5px; border-radius: 4px; font-size: 0.7rem; font-weight: 900;">MAX</span>
+        </a>
+
+        <!-- Текстовый ВК -->
+        <a href="https://vk.com/kupitzaborrostov" target="_blank" class="flex flex-col items-center hover:scale-110 transition" aria-label="ВКонтакте">
+            <span style="border: 1px solid #3b82f6; color: #3b82f6; padding: 1px 5px; border-radius: 4px; font-size: 0.7rem; font-weight: 900;">VK</span>
+        </a>
+        
+        <!-- Кнопка ЗВОНОК (Красный акцент) -->
+        <a href="tel:+79110743258" class="bg-[#E11D48] text-white px-5 md:px-8 py-3 rounded-2xl font-black text-[10px] md:text-xs flex items-center gap-3 hover:scale-105 transition active:scale-95 shadow-lg shadow-red-600/20" aria-label="Позвонить">
+             <span class="italic uppercase text-white">ЗВОНОК</span>
+        </a>
+    </nav>
+
+
+    <!-- СКРИПТ (СИНХРОНИЗИРОВАН С КАЛЬКУЛЯТОРОМ) -->
+    <script>
+function calculate() {
+    // Берем цену материала
+    const roofPrice = parseFloat(document.getElementById('roofType').value) || 0;
+    // Берем цену работы
+    const workPrice = parseFloat(document.getElementById('workType').value) || 0;
+    // Берем площадь
+    const area = document.getElementById('areaRange').value;
+    
+    // Обновляем текст площади на экране
+    document.getElementById('areaValue').innerText = area + " м²";
+    
+    // Синхронный расчет: (Цена1 + Цена2) * Площадь
+    if (roofPrice > 0) {
+        const total = (roofPrice + workPrice) * area;
+        document.getElementById('totalPrice').innerText = total.toLocaleString() + " ₽";
+    } else {
+        document.getElementById('totalPrice').innerText = "--- ₽";
+    }
+}
+
+// Чтобы калькулятор работал сразу после загрузки
+window.onload = calculate;
+</script>
+
+
+</body>
+</html>
